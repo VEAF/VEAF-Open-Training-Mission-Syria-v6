@@ -32374,7 +32374,7 @@ Commandes VEAF utiles (marqueur F10) : « -tanker Texaco 1 » amène ce ravitail
 				}, -- end of ["color"]
 				["hidden"] = false,
 				["properties"] = {},
-				["radius"] = 1500,
+				["radius"] = 1800,
 				["x"] = -12800,
 				["y"] = -3300,
 			}, -- end of [26]
